@@ -1,0 +1,8 @@
+name = input("How are you?")
+print("hello, Duy")
+old = input("How old are you?")
+print("You are 22 years old")
+city = input("Where do you live?")
+print("You live in HaNoi")
+objectives = input("What are your learning objectives?")
+print("Your learning objectives are to learn Python") 
